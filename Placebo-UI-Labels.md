@@ -18,6 +18,7 @@ myLabel = Label(
   align = 'center', # text position(if width & height > 0)
   antialias = 1 # text weight
 )
+```
 ### methods
 #### setText
 set label text
