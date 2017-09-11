@@ -20,32 +20,32 @@ myLabel = Label(
 )
 ```
 ### methods
-#### setText
+#### setText(string: text)
 set label text
 ```python
 myLabel.setText('This text is updated')
 ```
-#### setSize
+#### setSize(int: size)
 set text size
 ```
 myLabel.setSize(16)
 ```
-#### setFont
+#### setFont(string: font)
 set text font
 ```
 myLabel.setFont('arial')
 ```
-#### setColor
+#### setColor(tuple: color)
 set text color
 ```
 myLabel.setColor((255, 0, 0))
 ```
-#### setPos
+#### setPos(int: x, int: y)
 set text position on x & y
 ```
 myLabel.setPos(200, 100)
 ```
-#### setAlign
+#### setAlign(string: align)
 set text align in label
 `center` or `right` default is `left`
 ```
